@@ -1,0 +1,130 @@
+:root{
+  --y:#ffc107;
+  --d:#1a1a1a;
+  --w:#fafafa;
+  --s:0 15px 35px rgba(0,0,0,.07);
+}
+
+body{
+  background:var(--w);
+  font-family:sans-serif;
+  scroll-behavior:smooth;
+}
+
+.nav-link{
+  text-transform:lowercase;
+  font-weight:500;
+  margin-left:1.5rem;
+}
+
+.nav-link.active{color:var(--y)!important;}
+
+.hero-full{
+  height:80vh;
+  background:
+  linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+  url('https://i.pinimg.com/1200x/70/f0/5d/70f05d169c32b3d232f57f39b7246ff3.jpg') center/cover fixed;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:#fff;
+  border-radius:0 0 90px 90px;
+}
+
+.hero-full h1{
+  font:800 4.5rem 'Playfair Display',serif;
+  text-shadow:2px 4px 10px rgba(0,0,0,.3);
+}
+
+.recipe-link,.footer-box ul li a,.social a{
+  text-decoration:none;
+  color:inherit;
+}
+
+.modern-card-v3{
+  background:#fff;
+  border:none;
+  border-radius:40px;
+  overflow:hidden;
+  height:100%;
+  transition:.5s;
+  box-shadow:var(--s);
+}
+
+.img-box{
+  height:280px;
+  position:relative;
+  overflow:hidden;
+}
+
+.img-box img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.5s;
+}
+
+.tag-float{
+  position:absolute;
+  top:25px;
+  left:25px;
+  background:var(--y);
+  padding:6px 18px;
+  border-radius:50px;
+  font:800 .75rem sans-serif;
+}
+
+.featured-banner{
+  background:var(--d);
+  color:#fff;
+  border-radius:60px;
+  padding:80px;
+  margin:100px 0;
+}
+
+.testimonial-box{
+  background:#fff8e1;
+  padding:40px;
+  border-radius:30px;
+  border-left:8px solid var(--y);
+}
+
+footer{
+  background:#b08505;
+  color:#fff;
+  padding:40px 20px 20px;
+}
+
+.footer-container{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:30px;
+}
+
+.footer-box{
+  flex:1;
+  min-width:250px;
+}
+
+.footer-box h2{color:gold;margin-bottom:15px;}
+
+.social a{
+  font-size:22px;
+  margin-right:10px;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:30px;
+  padding-top:15px;
+  border-top:1px solid rgba(255,255,255,.3);
+  font-size:14px;
+}
+
+@media(max-width:768px){
+  .dual-layout{grid-template-columns:1fr;}
+  .stats-footer{flex-direction:column;gap:40px;}
+  .tips-banner{padding:30px;}
+}

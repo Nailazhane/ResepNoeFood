@@ -1,0 +1,94 @@
+:root {
+    --primary-color: #ffc107;
+    --dark-color: #2d3436;
+    --bg-soft: #faf8f5;
+}
+
+body{
+  background:var(--b);
+  font-family:'Plus Jakarta Sans',sans-serif;
+  color:var(--d);
+}
+
+.recipe-header{
+  font:2.5rem 'Playfair Display',serif;
+  margin-bottom:1rem;
+}
+
+.main-card{
+  background:#fff;
+  border-radius:30px;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,.03);
+}
+
+.img-container{
+  height:100%;
+  min-height:400px;
+}
+
+.img-recipe{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:0 30px 30px 0;
+}
+
+.recipe-badge{
+  background:#fff3cd;
+  color:#856404;
+  padding:6px 14px;
+  border-radius:50px;
+  font-size:.85rem;
+  font-weight:600;
+  display:inline-block;
+  margin-bottom:1rem;
+}
+
+.ingredient-item{
+  display:flex;
+  align-items:center;
+  padding:10px 0;
+  font-size:.95rem;
+  border-bottom:1px dashed #dee2e6;
+}
+
+.ingredient-item::before{
+  content:"•";
+  color:var(--p);
+  font-weight:700;
+  margin-right:10px;
+}
+
+.step-card{
+  background:#f8f9fa;
+  padding:15px 20px;
+  margin-bottom:12px;
+  border-left:5px solid var(--p);
+  border-radius:15px;
+  transition:.3s;
+}
+
+.step-card:hover{
+  transform:translateX(8px);
+  background:#fff;
+  box-shadow:0 10px 20px rgba(0,0,0,.05);
+}
+
+.step-number{
+  color:var(--p);
+  font-size:.8rem;
+  font-weight:700;
+}
+
+.btn-back{
+  padding:8px 20px;
+  border-radius:50px;
+  font-size:.9rem;
+}
+
+@media(max-width:768px){
+  .img-recipe{border-radius:30px 30px 0 0}
+  .recipe-header{font-size:1.8rem}
+  .img-container{min-height:250px}
+}
